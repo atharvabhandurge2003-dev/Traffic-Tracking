@@ -1,0 +1,6 @@
+ultralytics==8.3.228
+opencv-python==4.11.0.86
+lap==0.5.12
+numpy==2.5.4
+pandas==2.3.3
+streamlit==1.51.0
